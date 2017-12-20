@@ -7,3 +7,5 @@ In order to generate the thumbnails, can use the console command:
 ```python manage.py makethumbs --bucket <AWS_BUCKET> --start="s3folder/where/to/start"```
 
 It will go recursively and for each image it will create near it in S3 a thumbnail called 'thumb_<filename>.<ext>' where <filename> is the name of the original file. It will skip if there is already a file with this name.
+
+You can see it in action [here](http://s3gallery.ursultrubadur.org/folder/fs/Muntii_Nostri/).
