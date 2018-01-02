@@ -12,3 +12,10 @@ Example:
 }
 ```
 This file can be uploaded in any folder and it will have effect only for the folders contained in this one.
+
+2. Change the name of the site and the copyright
+- Overwrite in your settings_dev.py or settings_prod.py the values
+```
+SITE_NAME = 'Your Website Name'
+COPYRIGHT = 'yourcompany'
+```
