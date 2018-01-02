@@ -18,3 +18,5 @@ cd ..
 pip install -r requirements.txt # or sudo pip install -r requirements.txt
 python manage.py runserver
 ```
+
+4. Read [config](config) for more options.
